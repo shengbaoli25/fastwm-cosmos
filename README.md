@@ -1,6 +1,8 @@
 # FastWAM · Cosmos28 · ForceWM28
 
-**Current branch: `codex/realman-cup-joint-30k` — no-reference joint diffusion.**
+[训练约定：换数据集时添加配置](docs/TRAINING_DATASETS.md)
+
+**Current branch: `codex/jepa-action-force-latent-align`.**
 
 **Joint8 step10000 inference evaluation (2026-10-21):** independent Video/Force/Action
 sampling, compiled inference and CUDA Graph runners, 27-configuration offline replay,
