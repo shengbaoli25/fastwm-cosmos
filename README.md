@@ -19,3 +19,5 @@ python scripts/ablation/pi05.py --config configs/ablation/pi05.example.json
 数据源为 `rm71d_plug_transfer_20261029`，原始 78 条轨迹，任务“拔下插头并插入另一插座”。
 输入采用 `global/wrist` 双相机与 joint8 状态，模型不使用力输入；输出为 30 Hz、32×8 的
 绝对关节弧度与夹爪开度。HTTP 协议兼容现有 `realman-sync-v1` 客户端。
+
+[训练约定：换数据集时添加配置](docs/TRAINING_DATASETS.md)
