@@ -1,5 +1,7 @@
 # FastWAM · Cosmos28 · ForceWM28
 
+[训练约定：换数据集时添加配置](docs/TRAINING_DATASETS.md)
+
 **Current branch: `codex/ablation-rm71d78-fastwam` — independent FastWAM baseline.**
 
 This branch provides data preparation, explicit training/resume, and a `realman-sync-v1`
