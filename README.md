@@ -1,5 +1,7 @@
 # RM71D78 ForceVLA ablation
 
+[训练约定：换数据集时添加配置](docs/TRAINING_DATASETS.md)
+
 Current branch: **`codex/ablation-rm71d78-forcevla`**.
 
 Requested training recipe: **4 × H200, physical batch 64 per GPU (global 256),
